@@ -54,4 +54,4 @@ Para usar as macros: abra `Controle_Despesas_Recorrentes.xlsx` → `Alt+F11` →
 Excel (COUNTIFS, INDEX/MATCH, validação de dados, formatação condicional) · VBA (Outlook late binding, Scripting.Dictionary) · Python (openpyxl, pandas) · pytest
 
 ---
-Autor: **Gabriel Antônio Ribeiro**, Analista Financeiro · [LinkedIn](https://www.linkedin.com/in/gabriel-ant%C3%B4nio-ribeiro-017808210)
+Autor: **Gabriel Antônio Ribeiro**, Analista Financeiro · [LinkedIn](https://www.linkedin.com/in/gabriel-antonio-ribeiro)
